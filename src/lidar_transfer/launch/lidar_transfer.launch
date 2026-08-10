@@ -1,0 +1,7 @@
+<launch>
+
+        <node pkg="lidar_transfer" type="lidar_transfer" name="lidar_transfer" output="screen">
+        <param name="use_tof"      type="bool"       value="true"/>
+        </node>
+
+</launch>

@@ -1,0 +1,45 @@
+# Catkin / ROS build outputs
+build/
+devel/
+install/
+logs/
+.catkin_tools/
+.ros/
+
+# Runtime data
+*.bag
+*.bag.active
+*.ulg
+*.pcd
+*.csv
+*.log
+*.log.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Training and generated data
+datasets/
+runs/
+weights/
+*.onnx
+*.engine
+*.cache
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Project archives and temporary files
+*.ppt
+*.pptx
+*.tmp
+*.bak
+*~
