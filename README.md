@@ -33,6 +33,16 @@
 | 闭环观测 | 目标像素误差、飞行速度与高度 | 阻尼 Jacobian、滤波、限幅、中心锁定 | 水平速度或位置修正 |
 | 结果管理 | 目标类别、位置、时间与网格 | 空间去重、冷却时间抑制 | 单次任务巡查记录 |
 
+### Hardware Integration
+
+下图展示了野生动物巡查无人机的机载硬件连接关系：Pixhawk 飞控负责飞行控制，Orange Pi 5 Pro 负责边缘端感知与任务逻辑，Unitree LiDAR L2、D435i 深度相机、下视相机、ToF 测距和激光器共同构成定位、识别与对准链路。
+
+<p align="center">
+  <img src="docs/media/hardware-wiring.png" alt="野生动物巡查无人机机载硬件接线图" width="760">
+</p>
+
+<p align="center"><sub>机载传感器、飞控、边缘计算平台与执行器连接示意</sub></p>
+
 ## Codebase Overview
 
 > 这是整理后的可发布源码结构。编译目录、日志、点云缓存、训练数据、测试图片和历史备份未纳入仓库。
